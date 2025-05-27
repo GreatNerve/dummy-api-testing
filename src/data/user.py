@@ -8,12 +8,6 @@ user_search = [
     "role": "LP"
   },
   {
-    "UserId": "55c18550-5130-48bc-8503-a0e07d61b9f1",
-    "UserName": "Dheeraj Sharma",
-    "email": "greatnerve@gmail.com",
-    "role": "LP"
-  },
-  {
     "UserId": "26ba58f5-7edd-440c-b6f2-ab8d4b2d0c63",
     "UserName": "Dheeraj Sharma",
     "email": "admin@test.com",
